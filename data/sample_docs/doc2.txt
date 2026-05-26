@@ -1,0 +1,5 @@
+Cloud deployment is the process of packaging software and running it reliably on remote infrastructure. A production deployment normally includes container images, configuration through environment variables, health checks, logging, and automated release workflows.
+
+Containers make applications portable by bundling code with runtime dependencies. Platforms such as Kubernetes, managed container services, and serverless runtimes can scale workloads horizontally, restart failed processes, and route traffic to healthy instances.
+
+Strong cloud architecture separates stateless application services from persistent storage. Observability is also essential: metrics, traces, and structured logs help engineers understand latency, failures, capacity, and the operational health of the system.

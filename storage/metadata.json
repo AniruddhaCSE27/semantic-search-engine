@@ -1,0 +1,47 @@
+[
+  {
+    "chunk_id": "doc1-0000",
+    "source": "doc1.txt",
+    "text": "Machine learning is a field of artificial intelligence focused on building systems that learn patterns from data. Instead of being programmed with every rule, a model is trained on examples and then used to make predictions or discover structure in new information. Common supervised learning tasks include classification, where the model assigns labels, and regression, where it predicts continuous values. Training"
+  },
+  {
+    "chunk_id": "doc1-0001",
+    "source": "doc1.txt",
+    "text": "l assigns labels, and regression, where it predicts continuous values. Training quality depends on representative data, useful features, an appropriate evaluation metric, and careful validation on data the model has not seen before. Modern machine learning workflows often include data cleaning, feature engineering, model selection, hyperparameter tuning, and monitoring after deployment. For text and image"
+  },
+  {
+    "chunk_id": "doc1-0002",
+    "source": "doc1.txt",
+    "text": "ion, hyperparameter tuning, and monitoring after deployment. For text and image applications, embeddings are widely used to represent complex inputs as numerical vectors that preserve semantic meaning."
+  },
+  {
+    "chunk_id": "doc2-0000",
+    "source": "doc2.txt",
+    "text": "Cloud deployment is the process of packaging software and running it reliably on remote infrastructure. A production deployment normally includes container images, configuration through environment variables, health checks, logging, and automated release workflows. Containers make applications portable by bundling code with runtime dependencies. Platforms such as Kubernetes, managed container services, and"
+  },
+  {
+    "chunk_id": "doc2-0001",
+    "source": "doc2.txt",
+    "text": "ime dependencies. Platforms such as Kubernetes, managed container services, and serverless runtimes can scale workloads horizontally, restart failed processes, and route traffic to healthy instances. Strong cloud architecture separates stateless application services from persistent storage. Observability is also essential: metrics, traces, and structured logs help engineers understand latency, failures, capacity,"
+  },
+  {
+    "chunk_id": "doc2-0002",
+    "source": "doc2.txt",
+    "text": "ces, and structured logs help engineers understand latency, failures, capacity, and the operational health of the system."
+  },
+  {
+    "chunk_id": "doc3-0000",
+    "source": "doc3.txt",
+    "text": "Cybersecurity fundamentals focus on protecting systems, networks, and data from unauthorized access or disruption. Core security principles include confidentiality, integrity, availability, least privilege, defense in depth, and secure-by-default configuration. Authentication verifies identity, while authorization determines what an authenticated user or service is allowed to do. Encryption protects sensitive"
+  },
+  {
+    "chunk_id": "doc3-0001",
+    "source": "doc3.txt",
+    "text": "n authenticated user or service is allowed to do. Encryption protects sensitive information in transit and at rest, and strong key management is required to keep cryptographic controls effective. Practical security programs combine prevention, detection, and response. Teams use vulnerability scanning, patch management, audit logs, intrusion detection, incident response plans, and regular risk assessments to reduce"
+  },
+  {
+    "chunk_id": "doc3-0002",
+    "source": "doc3.txt",
+    "text": "sion detection, incident response plans, and regular risk assessments to reduce the likelihood and impact of attacks."
+  }
+]

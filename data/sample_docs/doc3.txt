@@ -1,0 +1,5 @@
+Cybersecurity fundamentals focus on protecting systems, networks, and data from unauthorized access or disruption. Core security principles include confidentiality, integrity, availability, least privilege, defense in depth, and secure-by-default configuration.
+
+Authentication verifies identity, while authorization determines what an authenticated user or service is allowed to do. Encryption protects sensitive information in transit and at rest, and strong key management is required to keep cryptographic controls effective.
+
+Practical security programs combine prevention, detection, and response. Teams use vulnerability scanning, patch management, audit logs, intrusion detection, incident response plans, and regular risk assessments to reduce the likelihood and impact of attacks.

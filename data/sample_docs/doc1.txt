@@ -1,0 +1,5 @@
+Machine learning is a field of artificial intelligence focused on building systems that learn patterns from data. Instead of being programmed with every rule, a model is trained on examples and then used to make predictions or discover structure in new information.
+
+Common supervised learning tasks include classification, where the model assigns labels, and regression, where it predicts continuous values. Training quality depends on representative data, useful features, an appropriate evaluation metric, and careful validation on data the model has not seen before.
+
+Modern machine learning workflows often include data cleaning, feature engineering, model selection, hyperparameter tuning, and monitoring after deployment. For text and image applications, embeddings are widely used to represent complex inputs as numerical vectors that preserve semantic meaning.
